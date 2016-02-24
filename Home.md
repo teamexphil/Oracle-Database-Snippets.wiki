@@ -19,3 +19,5 @@ https://github.com/teamexphil/Oracle-Database-Snippets/blob/master/calendar.sql
 Sometimes it seems a little bit sketchy to generate rows for your query by looking at dictionary views. There's no telling if the user who runs the query will have access to them, or if you use user only views they might not contain enough rows. Here is a query adapted from a sql server query which we can use. I've not really used recursive cte's much although they are a practical alternative to things like connect by prior in Oracle for a SQLServer or other database instance. Here is the original article [cte query](http://www.codeproject.com/Tips/811875/Generating-Desired-Amount-of-Rows-in-SQL-using-CTE)
 
 And here is my Oracle version: 
+
+https://github.com/teamexphil/Oracle-Database-Snippets/blob/master/Recursive_RowGen.sql

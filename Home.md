@@ -11,3 +11,11 @@ You can see a first attempt at this [here](https://github.com/teamexphil/Oracle-
 ## Calendar SQL in Oracle
 
 We used to use this as an interview question as we had a requirement for a (Jasper) report just like this to display a full year of month calendars. There a few fiddly bits to do with ordering and knowing some date format masks as well as building up data from the all_objects view (or sys.object in sql server or using a recursive CTE). It took me a while to remember it all and get it working so I thought I'd store it here in cased it's needed again.
+
+https://github.com/teamexphil/Oracle-Database-Snippets/blob/master/calendar.sql
+
+## Recursive CTE (as mentioned above) 
+
+Sometimes it seems a little bit sketchy to generate rows for your query by looking at dictionary views. There's no telling if the user who runs the query will have access to them, or if you use user only views they might not contain enough rows. Here is a query adapted from a sql server query which we can use. I've not really used recursive cte's much although they are a practical alternative to things like connect by prior in Oracle for a SQLServer or other database instance. Here is the original article [cte query](http://www.codeproject.com/Tips/811875/Generating-Desired-Amount-of-Rows-in-SQL-using-CTE)
+
+And here is my Oracle version: 

@@ -44,3 +44,12 @@ Sometimes it seems a little bit sketchy to generate rows for your query by looki
 And here is my Oracle version: 
 
 https://github.com/teamexphil/Oracle-Database-Snippets/blob/master/Recursive_RowGen.sql
+
+## Mandelbrot Java
+
+Here's a non database program I wrote a while back to draw a Mandelbrot set and allow zooming, after creating in placed it in a simple swing container. I first saw Mandelbrot's in an Amiga magazine in the early 90s but never got round to creating one. I didn't understand complex numbers at the time but this time I created a simple class to implement complex numbers and some operations on them. The most complicated part of the project turned out to be deciding how to colour the fractal and how this relates to the number of iterations performed. 
+
+Todo: * Enhance colouring of fractal
+      * Allow selection of fractal area using the mouse rather than inputting values by hand
+
+[Mandel Code](https://github.com/teamexphil/Other-snippets/tree/master/mandel_java)

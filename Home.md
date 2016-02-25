@@ -55,3 +55,9 @@ Todo: * Enhance colouring of fractal
 [Mandel Code](https://github.com/teamexphil/Other-snippets/tree/master/mandel_java)
 
 Sample image ![Fractal image](https://github.com/teamexphil/Other-snippets/blob/master/mandel_java/mandel.png)
+
+## 10Print
+I came across this one line maze generator a while back and couldn't believe there's a whole book about it (yes, I know it's not technically a maze)
+http://10print.org/
+
+I thought about implementing it in the languages I use currently and it's much more verbose. I mainly use Java and PL/SQL, but Python makes it easy. PL/SQL - not really one line but possible - first time I've used PUT rather than PUT_LINE, I'm sure some people here can do better!

@@ -62,4 +62,4 @@ http://10print.org/
 
 I thought about implementing it in the languages I use currently and it's much more verbose. I mainly use Java and PL/SQL, but Python makes it [easy](https://github.com/teamexphil/Other-snippets/blob/master/10print/10print.py). [PL/SQL](https://github.com/teamexphil/Other-snippets/blob/master/10print/10print.sql) - not really one line but possible - first time I've used PUT rather than PUT_LINE, I'm sure some people here can do better!
 
-![https://github.com/teamexphil/Other-snippets/blob/master/10print/10print.png](Maze)
+![Maze](https://github.com/teamexphil/Other-snippets/blob/master/10print/10print.png)

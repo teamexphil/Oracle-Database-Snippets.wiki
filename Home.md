@@ -53,3 +53,5 @@ Todo: * Enhance colouring of fractal
       * Allow selection of fractal area using the mouse rather than inputting values by hand
 
 [Mandel Code](https://github.com/teamexphil/Other-snippets/tree/master/mandel_java)
+
+Sample image ![Fractal image](https://github.com/teamexphil/Other-snippets/blob/master/mandel_java/mandel.png)

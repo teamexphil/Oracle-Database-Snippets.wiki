@@ -60,4 +60,6 @@ Sample image ![Fractal image](https://github.com/teamexphil/Other-snippets/blob/
 I came across this one line maze generator a while back and couldn't believe there's a whole book about it (yes, I know it's not technically a maze)
 http://10print.org/
 
-I thought about implementing it in the languages I use currently and it's much more verbose. I mainly use Java and PL/SQL, but Python makes it easy. PL/SQL - not really one line but possible - first time I've used PUT rather than PUT_LINE, I'm sure some people here can do better!
+I thought about implementing it in the languages I use currently and it's much more verbose. I mainly use Java and PL/SQL, but Python makes it [easy](https://github.com/teamexphil/Other-snippets/blob/master/10print/10print.py). [PL/SQL](https://github.com/teamexphil/Other-snippets/blob/master/10print/10print.sql) - not really one line but possible - first time I've used PUT rather than PUT_LINE, I'm sure some people here can do better!
+
+![https://github.com/teamexphil/Other-snippets/blob/master/10print/10print.png](Maze)

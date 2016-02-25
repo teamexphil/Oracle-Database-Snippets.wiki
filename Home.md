@@ -12,7 +12,7 @@ Here are some additional topics I'm going to be looking at either as a refresher
   * ~~Apply filter xml to query (dynamic sql)~~
   * Apply to apex report
   * Read File (xml?) / Write File
-  * XSLT?
+  * ~~XSLT~~
   * return data to client via refcursor or type etc
 
   * networking of some sort with pl/sql using http/tcp

@@ -2,6 +2,8 @@
 
 This is a place to store useful sql and pl/sql snippets and other programming tips and get to know GitHub. I've got lots tips stored away which may take a while to add.
 
+I'm also interested in helping people and being helped on [Stackoverflow](https://stackoverflow.com/users/3481220/kayakpim)
+
 Here are some additional topics I'm going to be looking at either as a refresher or for the 1st time:
 
   * ~~Valid XML~~

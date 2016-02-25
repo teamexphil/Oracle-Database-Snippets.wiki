@@ -6,8 +6,8 @@ Here are some additional topics I'm going to be looking at either as a refresher
 
   * ~~Valid XML~~
   * Format XML
-  * Read filter xml
-  * Apply filter xml to query (dynamic sql)
+  * ~~Read filter xml~~
+  * ~~Apply filter xml to query (dynamic sql)~~
   * Apply to apex report
   * Read File (xml?) / Write File
   * XSLT?
@@ -17,11 +17,11 @@ Here are some additional topics I'm going to be looking at either as a refresher
         
   * sql analytic (I've used this quite a bit but would be interested to investigate the less common uses)
   * xmlagg, listagg
-  * cte recursive
+  * ~~cte recursive~~
   * pipeline
   * merge
 
-  * Apex - look at creating another sample app with Apex 5
+  * Apex - look at creating another sample app with Apex 5 as my previous ones were purged on apex.oracle.com
 
 ## Filtering a table dynamically passing filter by XML
 

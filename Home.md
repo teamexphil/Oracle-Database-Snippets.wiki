@@ -2,6 +2,27 @@
 
 This is a place to store useful sql and pl/sql snippets and other programming tips and get to know GitHub. I've got lots tips stored away which may take a while to add.
 
+Here are some additional topics I'm going to be looking at either as a refresher or for the 1st time:
+
+  * ~~Valid XML~~
+  * Format XML
+  * Read filter xml
+  * Apply filter xml to query (dynamic sql)
+  * Apply to apex report
+  * Read File (xml?) / Write File
+  * XSLT?
+  * return data to client via refcursor or type etc
+
+  * networking of some sort with pl/sql using http/tcp
+        
+  * sql analytic (I've used this quite a bit but would be interested to investigate the less common uses)
+  * xmlagg, listagg
+  * cte recursive
+  * pipeline
+  * merge
+
+  * Apex - look at creating another sample app with Apex 5
+
 ## Filtering a table dynamically passing filter by XML
 
 I saw something where a sqlserver stored procedure accepted xml as input and dynamically queried a given table based on this filter. This is a bit more involved with Oracle as a query is so strongly bound to the output column names and dbms_sql is required rather than execute immediate to emulate this. This will change in 12c the return result function https://oracle-base.com/articles/12c/implicit-statement-results-12cr1

@@ -21,8 +21,8 @@ Here are some additional topics I'm going to be looking at either as a refresher
   * xmlagg, listagg
   * ~~cte recursive~~
   * pipeline
-  * merge
-
+  * ~~merge~~
+  * collections (a refresher)
   * Apex - look at creating another sample app with Apex 5 as my previous ones were purged on apex.oracle.com
 
 ## Filtering a table dynamically passing filter by XML
@@ -68,3 +68,8 @@ I thought about implementing it in the languages I use currently and it's much m
 All the examples of an xslt transformation I remember looked needlessly complicated, it was good to see a simple example which I've adapted here with a frivolous example.
 
 [xslt](https://github.com/teamexphil/Oracle-Database-Snippets/blob/master/xslt.sql)
+
+## Merge (SQL)
+I've never used merge much although it seems very useful == Upsert! I think this comes from starting at Oracle 7, some things I picked up some things I missed. I didn't feature much in a lot of code bases I was looking at. I can see it would be useful in data warehousing though. Here is about the simplest possible example:
+
+[Merge example](https://github.com/teamexphil/Oracle-Database-Snippets/blob/master/merge_example.sql) 

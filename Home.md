@@ -4,26 +4,9 @@ This is a place to store useful sql and pl/sql snippets and other programming ti
 
 I'm also interested in helping people and being helped on [Stackoverflow](https://stackoverflow.com/users/3481220/kayakpim)
 
-Here are some additional topics I'm going to be looking at either as a refresher or for the 1st time:
+Here are some additional topics I'm going to be looking at either as a refresher or for the time:
 
-  * ~~Valid XML~~
-  * Format XML
-  * ~~Read filter xml~~
-  * ~~Apply filter xml to query (dynamic sql)~~
-  * Apply to apex report
-  * Read File (xml?) / Write File
-  * ~~XSLT~~
-  * return data to client via refcursor or type etc
-
-  * networking of some sort with pl/sql using http/tcp
-        
-  * sql analytic (I've used this quite a bit but would be interested to investigate the less common uses)
-  * xmlagg, listagg
-  * ~~cte recursive~~
-  * pipeline
-  * ~~merge~~
-  * collections (a refresher)
-  * Apex - look at creating another sample app with Apex 5 as my previous ones were purged on apex.oracle.com
+[Todo](https://github.com/teamexphil/Oracle-Database-Snippets/wiki/Todo)
 
 ## Filtering a table dynamically passing filter by XML
 

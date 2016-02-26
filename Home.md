@@ -73,3 +73,16 @@ All the examples of an xslt transformation I remember looked needlessly complica
 I've never used merge much although it seems very useful == Upsert! I think this comes from starting at Oracle 7, some things I picked up some things I missed. I didn't feature much in a lot of code bases I was looking at. I can see it would be useful in data warehousing though. Here is about the simplest possible example:
 
 [Merge example](https://github.com/teamexphil/Oracle-Database-Snippets/blob/master/merge_example.sql) 
+
+## Collections
+As a reminder I've uploaded some simple collection examples the collection types can be summarized as:
+
+* Associative array - like a hash table, can use many types as a key and can have non sequential keys
+* Nested table - can be part of a table, needs to be instantiated with a constructor, can be sparse and of variable size
+* Varray - similar to nested table but size defined at creation (although can be increased later) and cannot be sparse
+
+I've also included and example or returning data from a procedure using table types which can then be selected from using the select ... from table() syntax
+
+[Collections 1](https://github.com/teamexphil/Oracle-Database-Snippets/blob/master/collection_examples.sql)
+[Collections 2](https://github.com/teamexphil/Oracle-Database-Snippets/blob/master/collection_examples2.sql)
+[Collections 3](https://github.com/teamexphil/Oracle-Database-Snippets/blob/master/collection_examples3.sql)

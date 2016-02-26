@@ -86,3 +86,13 @@ I've also included and example or returning data from a procedure using table ty
 [Collections 1](https://github.com/teamexphil/Oracle-Database-Snippets/blob/master/collection_examples.sql)
 [Collections 2](https://github.com/teamexphil/Oracle-Database-Snippets/blob/master/collection_examples2.sql)
 [Collections 3](https://github.com/teamexphil/Oracle-Database-Snippets/blob/master/collection_examples3.sql)
+
+## Analytics
+I'd like to become more conversant with complex analytic queries so I'll return to this area later, for now here are some simple examples
+
+[Analytics](https://github.com/teamexphil/Oracle-Database-Snippets/blob/master/analytic_examples.sql)
+
+## Tree walk
+For a long time I thought you could only do this with connect by prior, but seeing the recursive query above made me realise you can do the same thing with CTEs. I think the connect by prior example is more readable though.
+
+[treewalk](https://github.com/teamexphil/Oracle-Database-Snippets/blob/master/connectbyprior_example.sql)

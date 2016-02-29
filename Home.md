@@ -79,3 +79,9 @@ I'd like to become more conversant with complex analytic queries so I'll return 
 For a long time I thought you could only do this with connect by prior, but seeing the recursive query above made me realise you can do the same thing with CTEs. I think the connect by prior example is more readable though.
 
 [treewalk](https://github.com/teamexphil/Oracle-Database-Snippets/blob/master/connectbyprior_example.sql)
+
+## Sed and Regex
+While reading up about shell scripting the other day I found a useful guide to SED, regular expressions and other things. I thought I'd make a not here:
+
+[Sed](http://www.grymoire.com/Unix/Sed.html) 
+[Regex](http://www.grymoire.com/Unix/Regular.html#uh-7)

@@ -85,3 +85,7 @@ While reading up about shell scripting the other day I found a useful guide to S
 
 [Sed](http://www.grymoire.com/Unix/Sed.html) 
 [Regex](http://www.grymoire.com/Unix/Regular.html#uh-7)
+
+## Web services with pl/sql
+
+Interesting blog post here: https://martin-mares.com/2010/08/oracle-db-consume-wsdl-webservice-in-plsql/

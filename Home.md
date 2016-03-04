@@ -89,3 +89,5 @@ While reading up about shell scripting the other day I found a useful guide to S
 ## Web services with pl/sql
 
 Interesting blog post here: https://martin-mares.com/2010/08/oracle-db-consume-wsdl-webservice-in-plsql/
+
+Another example using apex https://docs.oracle.com/cd/E14373_01/appdev.32/e13363/web_serv.htm#CHDHEEIB

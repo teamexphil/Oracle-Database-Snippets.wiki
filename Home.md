@@ -91,3 +91,14 @@ While reading up about shell scripting the other day I found a useful guide to S
 Interesting blog post here: https://martin-mares.com/2010/08/oracle-db-consume-wsdl-webservice-in-plsql/
 
 Another example using apex https://docs.oracle.com/cd/E14373_01/appdev.32/e13363/web_serv.htm#CHDHEEIB
+
+## Sample ETL
+Here's a basic pl/sql package to load, validate and insert data based on a flat file, using 11g we can set a preprocess set to get any file and append it to the file picked up by the external table, I'll add this later as it's likely that a file load would encompass multiple files
+
+[ETL](https://github.com/teamexphil/Oracle-Database-Snippets/blob/master/P_EMP_LOAD.pls)
+
+## Sample Batch Load
+
+Bare Bones unfinished implementation to run and log batch processes dynamically based on inserts
+[BatchLoader](https://github.com/teamexphil/Oracle-Database-Snippets/blob/master/P_BATCH_PROCESS.sql)
+ 
